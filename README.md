@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hostel Management System
 
 ## About the Project
@@ -22,3 +23,6 @@ A web-based application developed to manage hostel activities.
 2. Open the project in VS Code or Eclipse.
 3. Configure the database.
 4. Run the Spring Boot application.
+=======
+# Rock-Paper-Scissors
+>>>>>>> 7d3b94a543a27806436a70aaa839111f2bb694bc
